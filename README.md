@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey, I'm HarborGross 👋
 
-<!--
-**HarborGross/HarborGross** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · Thinking in systems
 
-Here are some ideas to get you started:
+I'm a embedded systems developer. Curious developer, occasional writer. Writing from Porto, Portugal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 💬 Ask me about testing
+- 🔭 Currently building a browser extension
+- 🌱 Learning Japanese and Bulgarian
+
+## Beyond code
+
+- Into manga
+- A firm believer in good documentation
+
+## Curious about
+
+- CSS
+- distributed systems
+- type systems
+
+## Daily drivers
+
+- Python, Perl, Python & PyTorch, Elixir, JavaScript & React, Java
+
+## Spoken languages
+
+- Learning Latvian
+
+## Currently
+
+- 📚 Learning Go and Rust
+- 🧪 Exploring Python
+
+_Feel free to reach out if something here resonates._
